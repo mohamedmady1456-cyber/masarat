@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://masarat-mobarad.com/sitemap.xml
